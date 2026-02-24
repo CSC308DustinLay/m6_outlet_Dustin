@@ -1,24 +1,157 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
         <!--View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="m6_outlet_Dustin" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rG6-Dy-dBT">
+                                <rect key="frame" x="30" y="218" width="333" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="2yx-hG-VcY"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="35"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Qhr-BO-ibl"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="QtE-4T-BBX">
+                                <rect key="frame" x="30" y="333" width="333" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="65" id="T5P-zy-O66"/>
+                                    <constraint firstAttribute="height" constant="65" id="oLN-qB-tCp"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="35"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="alI-2P-Cw2"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="tbg-tO-Tvb">
+                                <rect key="frame" x="30" y="448" width="333" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="65" id="QJR-Rf-V5k"/>
+                                    <constraint firstAttribute="height" constant="65" id="vgs-Kc-FT5"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="35"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="EMm-Pt-WAH"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Pfl-iy-Aad">
+                                <rect key="frame" x="30" y="563" width="333" height="65"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="65" id="941-jx-uFb"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="65" id="zHv-Zv-YKZ"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="35"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="buttonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Faj-kv-AJG"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dWu-au-cps">
+                                <rect key="frame" x="20" y="653" width="353" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="Ffl-Y6-0Eo"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="25"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" tag="-1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sEP-hf-4Mp">
+                                <rect key="frame" x="30" y="723" width="75" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="75" id="LEG-qJ-lfM"/>
+                                    <constraint firstAttribute="height" constant="45" id="tpO-2q-kPh"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="-">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="60"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="actionButtons:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Ajb-z5-lhz"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" tag="1" contentMode="scaleToFill" horizontalHuggingPriority="251" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="haR-kG-e97">
+                                <rect key="frame" x="205" y="723" width="138" height="45"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="45" id="0W6-Eb-40n"/>
+                                    <constraint firstAttribute="height" constant="45" id="EsC-jU-vBN"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="+">
+                                    <fontDescription key="titleFontDescription" type="system" pointSize="65"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="actionButtons:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Plg-yM-XUo"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="dWu-au-cps" secondAttribute="trailing" constant="20" id="2Tx-gZ-PB6"/>
+                            <constraint firstItem="Pfl-iy-Aad" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="30" id="4km-NZ-47j"/>
+                            <constraint firstItem="QtE-4T-BBX" firstAttribute="top" secondItem="rG6-Dy-dBT" secondAttribute="bottom" constant="50" id="A3I-6k-XO1"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="haR-kG-e97" secondAttribute="trailing" constant="50" id="B0F-Ba-Jeq"/>
+                            <constraint firstItem="rG6-Dy-dBT" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="30" id="CRG-pS-Hhg"/>
+                            <constraint firstItem="tbg-tO-Tvb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="30" id="ElR-78-xlP"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="tbg-tO-Tvb" secondAttribute="trailing" constant="30" id="OrM-as-kAn"/>
+                            <constraint firstItem="tbg-tO-Tvb" firstAttribute="top" secondItem="QtE-4T-BBX" secondAttribute="bottom" constant="50" id="P01-Xa-8oV"/>
+                            <constraint firstItem="haR-kG-e97" firstAttribute="top" secondItem="dWu-au-cps" secondAttribute="bottom" constant="30" id="PeG-ZP-jna"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="QtE-4T-BBX" secondAttribute="trailing" constant="30" id="PjE-Ir-ytb"/>
+                            <constraint firstItem="sEP-hf-4Mp" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="30" id="PjX-z1-fTw"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="Pfl-iy-Aad" secondAttribute="trailing" constant="30" id="WnB-mP-3NY"/>
+                            <constraint firstItem="sEP-hf-4Mp" firstAttribute="top" secondItem="dWu-au-cps" secondAttribute="bottom" constant="30" id="XuI-p8-BEO"/>
+                            <constraint firstItem="rG6-Dy-dBT" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="100" id="bMm-vc-vYy"/>
+                            <constraint firstItem="dWu-au-cps" firstAttribute="top" secondItem="Pfl-iy-Aad" secondAttribute="bottom" constant="25" id="gkw-RD-lhN"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="rG6-Dy-dBT" secondAttribute="trailing" constant="30" id="lP2-Vl-Z9F"/>
+                            <constraint firstItem="haR-kG-e97" firstAttribute="leading" secondItem="sEP-hf-4Mp" secondAttribute="trailing" constant="100" id="pS1-9I-Tdg"/>
+                            <constraint firstItem="QtE-4T-BBX" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="30" id="rt9-ix-Rwa"/>
+                            <constraint firstItem="dWu-au-cps" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="wMY-bB-Mzb"/>
+                            <constraint firstItem="Pfl-iy-Aad" firstAttribute="top" secondItem="tbg-tO-Tvb" secondAttribute="bottom" constant="50" id="ywb-uk-keN"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="idkMan" destination="dWu-au-cps" id="vrr-1g-gfh"/>
+                        <outletCollection property="testButton" destination="rG6-Dy-dBT" collectionClass="NSMutableArray" id="TOK-0u-06f"/>
+                        <outletCollection property="testButton" destination="QtE-4T-BBX" collectionClass="NSMutableArray" id="lPy-oT-S3m"/>
+                        <outletCollection property="testButton" destination="tbg-tO-Tvb" collectionClass="NSMutableArray" id="xvh-fT-Sy6"/>
+                        <outletCollection property="testButton" destination="Pfl-iy-Aad" collectionClass="NSMutableArray" id="itO-Gn-PJ5"/>
+                        <outletCollection property="buttons" destination="sEP-hf-4Mp" collectionClass="NSMutableArray" id="jBR-fa-8rl"/>
+                        <outletCollection property="buttons" destination="haR-kG-e97" collectionClass="NSMutableArray" id="xOG-8j-RbT"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="139" y="131"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>
